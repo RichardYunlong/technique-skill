@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-label="three pipeline concepts">
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1120"/>
+      <stop offset="1" stop-color="#0E1A2E"/>
+    </linearGradient>
+    <pattern id="check" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#0D1728"/>
+      <rect width="8" height="8" fill="#1A2942"/>
+      <rect x="8" y="8" width="8" height="8" fill="#1A2942"/>
+    </pattern>
+    <pattern id="stripes" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="9" height="18" fill="#3B82F6" fill-opacity="0.26"/>
+    </pattern>
+    <radialGradient id="keyglow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22C55E" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#22C55E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="arrow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+    <g id="fig2">
+      <circle cx="30" cy="16" r="13"/>
+      <path d="M30 32c12 0 22 10 22 24v40c0 4-4 4-4 0V62c0-8-8-12-18-12S12 54 12 62v34c0 4-4 4-4 0V56c0-14 10-24 22-24z"/>
+    </g>
+  </defs>
+  <rect width="1200" height="470" rx="24" fill="url(#pbg)"/>
+  <rect x="1.5" y="1.5" width="1197" height="467" rx="23" fill="none" stroke="#FFFFFF" stroke-opacity="0.10"/>
+  <rect x="34" y="34" width="352" height="402" rx="20" fill="#121E36" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <rect x="424" y="34" width="352" height="402" rx="20" fill="#121E36" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <rect x="814" y="34" width="352" height="402" rx="20" fill="#121E36" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <text x="210" y="76" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#AFC3DD" letter-spacing="3">CUTOUT</text>
+  <text x="600" y="76" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#AFC3DD" letter-spacing="3">KEYING</text>
+  <text x="990" y="76" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#AFC3DD" letter-spacing="3">REPAIR</text>
+  <rect x="64" y="108" width="126" height="216" rx="14" fill="#0C1626" stroke="#FFFFFF" stroke-opacity="0.10"/>
+  <rect x="64" y="108" width="126" height="216" rx="14" fill="url(#stripes)"/>
+  <circle cx="86" cy="138" r="16" fill="#F59E0B" fill-opacity="0.75"/>
+  <circle cx="170" cy="266" r="18" fill="#EC4899" fill-opacity="0.65"/>
+  <use href="#fig2" transform="translate(91 148) scale(1.2)" fill="#F2F6FC"/>
+  <text x="127" y="352" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#6E82A0" letter-spacing="1.6">SOURCE</text>
+  <path d="M206 216h34" stroke="url(#arrow)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M240 208l12 8l-12 8z" fill="#A855F7"/>
+  <rect x="262" y="108" width="126" height="216" rx="14" fill="url(#check)" stroke="#FFFFFF" stroke-opacity="0.10"/>
+  <use href="#fig2" transform="translate(289 148) scale(1.2)" fill="#F2F6FC"/>
+  <text x="325" y="352" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#6E82A0" letter-spacing="1.6">ALPHA</text>
+  <rect x="454" y="108" width="126" height="216" rx="14" fill="#00E676" stroke="#FFFFFF" stroke-opacity="0.18"/>
+  <use href="#fig2" transform="translate(481 148) scale(1.2)" fill="#062A16"/>
+  <text x="517" y="352" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#6E82A0" letter-spacing="1.6">GREEN</text>
+  <path d="M596 216h34" stroke="url(#arrow)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M630 208l12 8l-12 8z" fill="#A855F7"/>
+  <rect x="652" y="108" width="126" height="216" rx="14" fill="#0C1626" stroke="#FFFFFF" stroke-opacity="0.10"/>
+  <circle cx="715" cy="216" r="74" fill="url(#keyglow)"/>
+  <use href="#fig2" transform="translate(679 148) scale(1.2)" fill="#F2F6FC"/>
+  <text x="715" y="352" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#6E82A0" letter-spacing="1.6">MATTE</text>
+  <rect x="844" y="108" width="126" height="216" rx="14" fill="#0C1626" stroke="#FFFFFF" stroke-opacity="0.10"/>
+  <use href="#fig2" transform="translate(871 148) scale(1.2)" fill="#E8EEF7"/>
+  <circle cx="884" cy="202" r="6" fill="#F59E0B"/>
+  <circle cx="928" cy="208" r="5" fill="#F59E0B"/>
+  <circle cx="912" cy="238" r="4" fill="#F59E0B"/>
+  <circle cx="884" cy="202" r="14" fill="none" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="5 5"/>
+  <text x="907" y="352" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#6E82A0" letter-spacing="1.6">RESIDUE</text>
+  <path d="M986 216h34" stroke="url(#arrow)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M1020 208l12 8l-12 8z" fill="#A855F7"/>
+  <rect x="1042" y="108" width="126" height="216" rx="14" fill="#0C1626" stroke="#FFFFFF" stroke-opacity="0.10"/>
+  <use href="#fig2" transform="translate(1069 148) scale(1.2)" fill="#E8EEF7"/>
+  <ellipse cx="1105" cy="240" rx="13" ry="9" fill="#22C55E" fill-opacity="0.55"/>
+  <circle cx="1144" cy="132" r="15" fill="#22C55E"/>
+  <path d="M1138 132l5 6l9-11" fill="none" stroke="#062A16" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1105" y="352" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#6E82A0" letter-spacing="1.6">CLEAN</text>
+</svg>
